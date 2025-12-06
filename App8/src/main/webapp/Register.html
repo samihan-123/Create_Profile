@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>User Registration</title>
+
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #43cea2, #185a9d);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .register-container {
+    background: #fff;
+    padding: 40px 35px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    width: 90%;
+    max-width: 420px;
+    text-align: center;
+  }
+
+  h1 {
+    color: #333;
+    margin-bottom: 25px;
+    font-size: 28px;
+  }
+
+  form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  input[type="text"],
+  input[type="password"],
+  input[type="email"],
+  input[type="tel"] {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+    transition: 0.3s ease;
+  }
+
+  input[type="text"]:focus,
+  input[type="password"]:focus,
+  input[type="email"]:focus,
+  input[type="tel"]:focus {
+    border-color: #43cea2;
+    box-shadow: 0 0 5px #43cea2;
+    outline: none;
+  }
+
+  input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #43cea2, #185a9d);
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background 0.4s ease;
+  }
+
+  input[type="submit"]:hover {
+    background: linear-gradient(135deg, #2ebf91, #0f4675);
+  }
+
+  @media (max-width: 600px) {
+    .register-container {
+      padding: 30px 20px;
+      border-radius: 15px;
+    }
+
+    h1 {
+      font-size: 24px;
+    }
+  }
+</style>
+</head>
+
+<body>
+  <div class="register-container">
+    <h1><u>User Registration</u></h1>
+    <form action="reg" method="post">
+      <input type="text" name="uname" placeholder="Enter Username" required>
+      <input type="password" name="upwd" placeholder="Enter Password" required>
+      <input type="text" name="ufname" placeholder="Enter First Name" required>
+      <input type="text" name="ulname" placeholder="Enter Last Name" required>
+      <input type="email" name="umail" placeholder="Enter Email ID" required>
+      <input type="tel" name="uphone" placeholder="Enter Phone Number" pattern="[0-9]{10}" required>
+      <input type="submit" value="Register">
+    </form>
+  </div>
+</body>
+</html>
